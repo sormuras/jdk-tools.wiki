@@ -17,3 +17,8 @@ A collection of cool and interesting JDK tool call examples.
 - `jshell https://github.com/sormuras/hello/raw/main/Hello.java` loads a file from a remote location since JDK 11
 - `jshell PRINTING` defines short `print`-methods mapped to their `System.out.print`-methods since JDK 9
 - `jshell JAVASE` star-imports types from many (all?) Java SE packages since JDK 9
+
+## `java`
+
+- `java -XshowSettings --version` prints all system properties and other VM settings since JDK ?
+

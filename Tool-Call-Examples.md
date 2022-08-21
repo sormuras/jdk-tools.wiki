@@ -10,7 +10,7 @@ A collection of cool and interesting JDK tool call examples.
 
 ## `java`
 
-- `java --list-modules` prints a list of all system module name and versions
+- `java --list-modules` prints a list of all system module name and versions since JDK 9
 - `java -XshowSettings --version` prints all system properties and other VM settings since JDK ?
 
 ## `javac`

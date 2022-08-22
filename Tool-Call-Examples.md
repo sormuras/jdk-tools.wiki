@@ -17,8 +17,11 @@ A collection of cool and interesting JDK tool call examples.
 
 - `javac --module foo,bar --module-source-path . -d out` compiles all Java source files of multiple modules since JDK 9
 
+## `jlink`
+
+- `jlink --add-modules java.base --output image` creates a minimal Java runtime image since JDK 9
+
 ## `jshell`
 
-- `jshell https://github.com/sormuras/hello/raw/main/Hello.java` loads a file from a remote location since JDK 11
 - `jshell PRINTING` defines short `print`-methods mapped to their `System.out.print`-methods since JDK 9
 - `jshell JAVASE` star-imports types from many (all?) Java SE packages since JDK 9

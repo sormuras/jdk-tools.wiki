@@ -17,6 +17,10 @@ A collection of cool and interesting JDK tool call examples.
 
 - `javac --module foo,bar --module-source-path . -d out` compiles all Java source files of multiple modules since JDK 9
 
+## `javap`
+
+- `javap -sysinfo -constants java.lang.Byte` renders information gathered by disassembling a Java class since JDK 5
+
 ## `jlink`
 
 - `jlink --add-modules java.base --output image` creates a minimal Java runtime image since JDK 9
